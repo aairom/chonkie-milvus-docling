@@ -1,0 +1,5 @@
+pymilvus
+ollama
+requests
+"chonkie[all]" 
+"docling[all]"
